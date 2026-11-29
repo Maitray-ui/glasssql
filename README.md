@@ -4,7 +4,9 @@ Ask your data in plain English and see exactly how it was answered.
 
 GlassSQL is a text-to-SQL tool. You upload a CSV, type a question, and an LLM writes a SQL query that DuckDB runs locally. The generated SQL is always shown next to the result, and every query passes through a read-only safety guard before it runs.
 
-[Add screenshot 1: the main page]
+![Answer view](screenshots/1-answer.png)
+![Guardrails](screenshots/2-guardrail.png)
+![Second dataset](screenshots/3-hr.png)
 
 ## Why "Glass"
 
