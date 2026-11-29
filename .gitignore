@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.csv
+queries_log.jsonl
+dev_log_day3.jsonl
+session*.txt
+.DS_Store
